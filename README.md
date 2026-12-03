@@ -93,6 +93,8 @@ I turn messy data and language models into systems people can actually use.
   <img src="https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&hide_border=true" alt="GitHub streak"/>
 </p>
 
+🧩 Problem solving (NeetCode / LeetCode)
+<p align="center"> <a href="https://leetcode.com/u/AmruthaJayachandra"> <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=light&ext=heatmap" alt="LeetCode stats"/> </a> </p>
 ---
 
 <p align="center">
