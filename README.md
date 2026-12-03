@@ -16,7 +16,7 @@
 
 I turn messy data and language models into systems people can actually use.
 
-- 🔬 **AI Engineer** at Wisetek Providers Inc.
+- 🔬 **Applied AI Engineer** at George Washington University's **LAiSER lab**, fine-tuning transformer models to map text to skill taxonomies
 - 🎓 **MS in Data Science**, George Washington University (May 2026) · B.E. in Computer Science
 - 💼 ~3 years at **Deloitte Consulting** as a Data Analyst / Data Scientist before grad school
 - 🏗️ I like end-to-end work: data pipelines, retrieval, agents, evals, and shipping it
@@ -82,19 +82,44 @@ I turn messy data and language models into systems people can actually use.
   </tr>
 </table>
 
+## 🏛️ System design daily
+
+I practice one system design problem a day: requirements, back-of-envelope math, a diagram, and the trade-offs I'd defend in an interview.
+
+<p>
+  <a href="https://github.com/AmruthaJayachandradhara/system-design-daily"><img src="https://img.shields.io/badge/Repo-system--design--daily-181717?style=for-the-badge&logo=github&logoColor=white" alt="system-design-daily repo"/></a>
+  <img src="https://img.shields.io/badge/Practice-Daily-2EA043?style=for-the-badge" alt="Daily practice"/>
+</p>
+
+| Topic | Status |
+|---|---|
+| URL shortener | ⬜ |
+| Rate limiter | ⬜ |
+| News feed | ⬜ |
+| Chat app | ⬜ |
+| RAG pipeline at scale | ⬜ |
+
+<sub>Latest write-ups live in the repo. I update this table as I go.</sub>
+
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmruthaJayachandradhara&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmruthaJayachandradhara&layout=compact&hide_border=true&langs_count=6" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmruthaJayachandradhara&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmruthaJayachandradhara&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </p>
 
-🧩 Problem solving (NeetCode / LeetCode)
-<p align="center"> <a href="https://leetcode.com/u/AmruthaJayachandra"> <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=dark&ext=heatmap" alt="LeetCode stats"/> </a> </p>
+## 🧩 Problem solving (NeetCode / LeetCode)
+
+<p align="center">
+  <a href="https://leetcode.com/u/AmruthaJayachandra">
+    <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=dark&ext=heatmap" alt="LeetCode stats"/>
+  </a>
+</p>
+
 ---
 
 <p align="center">
