@@ -121,7 +121,7 @@ AI / data systems   ░░░░░░░░░░   0 / 6   RAG at scale, featu
 
 <p align="center">
   <a href="https://leetcode.com/u/AmruthaJayachandra">
-    <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=dark&border=0&ext=heatmap" alt="LeetCode stats" width="100%"/>
+    <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=dark&border=0&ext=heatmap&width=830" alt="LeetCode stats"/>
   </a>
 </p>
 
