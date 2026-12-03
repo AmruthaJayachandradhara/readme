@@ -16,7 +16,7 @@
 
 I turn messy data and language models into systems people can actually use.
 
-- 🔬 **Applied AI Engineer** at George Washington University's **LAiSER lab**, fine-tuning transformer models to map text to skill taxonomies
+- 🔬 **AI Engineer** at Wisetek Providers Inc.
 - 🎓 **MS in Data Science**, George Washington University (May 2026) · B.E. in Computer Science
 - 💼 ~3 years at **Deloitte Consulting** as a Data Analyst / Data Scientist before grad school
 - 🏗️ I like end-to-end work: data pipelines, retrieval, agents, evals, and shipping it
