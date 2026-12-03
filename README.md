@@ -109,12 +109,12 @@ AI / data systems   ░░░░░░░░░░   0 / 6   RAG at scale, featu
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmruthaJayachandradhara&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmruthaJayachandradhara&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmruthaJayachandradhara&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmruthaJayachandradhara&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&theme=dark&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ## 🧩 Problem solving (NeetCode / LeetCode)
