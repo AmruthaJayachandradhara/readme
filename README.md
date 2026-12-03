@@ -84,22 +84,27 @@ I turn messy data and language models into systems people can actually use.
 
 ## 🏛️ System design daily
 
-I practice one system design problem a day: requirements, back-of-envelope math, a diagram, and the trade-offs I'd defend in an interview.
+One problem a day: requirements, back-of-envelope math, a diagram, and the trade-offs I'd defend in an interview. Every write-up lives in [**System-Design**](https://github.com/AmruthaJayachandradhara/System-Design).
 
-<p>
-  <a href="https://github.com/AmruthaJayachandradhara/system-design-daily"><img src="https://img.shields.io/badge/Repo-system--design--daily-181717?style=for-the-badge&logo=github&logoColor=white" alt="system-design-daily repo"/></a>
-  <img src="https://img.shields.io/badge/Practice-Daily-2EA043?style=for-the-badge" alt="Daily practice"/>
+<!-- SD-STATS:START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Solved-0%20%2F%2030-2EA043?style=for-the-badge&labelColor=0d1117" alt="Solved"/>
+  <img src="https://img.shields.io/badge/Current%20streak-0%20days-F78166?style=for-the-badge&labelColor=0d1117" alt="Current streak"/>
+  <img src="https://img.shields.io/badge/Longest%20streak-0%20days-58A6FF?style=for-the-badge&labelColor=0d1117" alt="Longest streak"/>
+  <img src="https://img.shields.io/badge/Last%20practiced-%E2%80%94-8B949E?style=for-the-badge&labelColor=0d1117" alt="Last practiced"/>
 </p>
 
-| Topic | Status |
-|---|---|
-| URL shortener | ⬜ |
-| Rate limiter | ⬜ |
-| News feed | ⬜ |
-| Chat app | ⬜ |
-| RAG pipeline at scale | ⬜ |
+```text
+Progress    ░░░░░░░░░░░░░░░░░░░░    0%   (0 / 30)
 
-<sub>Latest write-ups live in the repo. I update this table as I go.</sub>
+Fundamentals        ░░░░░░░░░░   0 / 8   scaling, caching, CAP, sharding, queues
+Building blocks     ░░░░░░░░░░   0 / 6   load balancer, rate limiter, KV store
+Classic designs     ░░░░░░░░░░   0 / 10  URL shortener, news feed, chat, video
+AI / data systems   ░░░░░░░░░░   0 / 6   RAG at scale, feature store, data pipeline
+```
+<!-- SD-STATS:END -->
+
+<sub>Auto-updated daily from my System-Design repo. Bars: ░ = to do, █ = done.</sub>
 
 ## 📊 GitHub stats
 
@@ -116,7 +121,7 @@ I practice one system design problem a day: requirements, back-of-envelope math,
 
 <p align="center">
   <a href="https://leetcode.com/u/AmruthaJayachandra">
-    <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=dark&ext=heatmap" alt="LeetCode stats"/>
+    <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=transparent&border=0&ext=heatmap" alt="LeetCode stats"/>
   </a>
 </p>
 
